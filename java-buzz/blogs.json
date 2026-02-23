@@ -1,0 +1,14 @@
+{
+    "blogs": [
+        {"title": "Welcome to Java Buzz", "date": "2026-02-01", "content": "We are thrilled to open our doors..."},
+        {"title": "New Seasonal Latte", "date": "2026-02-05", "content": "Try our delicious chocolate hazelnut latte..."},
+        {"title": "Coffee Brewing Tips", "date": "2026-02-07", "content": "Learn how to brew the perfect cup at home..."},
+        {"title": "Barista Spotlight", "date": "2026-02-10", "content": "Meet our talented barista team..."},
+        {"title": "Eco-Friendly Cups", "date": "2026-02-12", "content": "We are going green with sustainable cups..."},
+        {"title": "Weekend Specials", "date": "2026-02-14", "content": "Check out our weekend coffee specials..."},
+        {"title": "Customer Stories", "date": "2026-02-16", "content": "Read stories from our amazing customers..."},
+        {"title": "Coffee Tasting Event", "date": "2026-02-18", "content": "Join our upcoming coffee tasting event..."},
+        {"title": "New Pastry Menu", "date": "2026-02-20", "content": "Introducing fresh pastries baked daily..."},
+        {"title": "Loyalty Program", "date": "2026-02-22", "content": "Sign up for rewards and exclusive deals..."}
+    ]
+}

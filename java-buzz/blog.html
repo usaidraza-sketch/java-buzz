@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Buzz Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Java Buzz</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="location.html">Location</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+    </nav>
+
+    <section class="blog">
+        <h2>Latest News & Updates</h2>
+        <div id="blog-container"></div>
+    </section>
+
+    <script>
+        fetch('blogs.json')
+            .then(response => response.json())
+            .then(data => {
+                const container = document.getElementById('blog-container');
+                data.blogs.forEach(blog => {
+                    const blogDiv = document.createElement('div');
+                    blogDiv.classList.add('blog-post');
+                    blogDiv.innerHTML = `
+                        <h3>${blog.title}</h3>
+                        <p>${blog.date}</p>
+                        <p>${blog.content}</p>
+                    `;
+                    container.appendChild(blogDiv);
+                });
+            });
+    </script>
+</body>
+</html>
